@@ -1,0 +1,9 @@
+﻿<Application x:Class="Hyper_Flexible_Computer_Wallpapers.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Hyper_Flexible_Computer_Wallpapers"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
